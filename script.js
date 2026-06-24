@@ -22,7 +22,7 @@ const defaultGalleryPhotos = [
   "photo-636.jpg",
 ];
 
-const weddingDate = new Date("2026-07-29T10:00:00+07:00");
+const weddingDate = new Date("2026-07-25T10:00:00+07:00");
 const wishStorageKey = "tide-kook-wedding-wishes-v2";
 const wishResetMarkerKey = "tide-kook-wedding-wishes-reset-20260624-1";
 const legacyWishStorageKeys = ["tide-kook-wedding-wishes", "tide-kook-wedding-wishes-v2"];

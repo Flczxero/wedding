@@ -2,7 +2,7 @@
 
 Netlify-ready wedding landing page with:
 
-- countdown to 29 July 2026 at 10:00 AM Bangkok time
+- countdown to 25 July 2026 at 10:00 AM Bangkok time
 - bundled gallery photos
 - shared guest wishes via a Netlify Function and Netlify Blobs
 
