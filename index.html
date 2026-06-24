@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Areeya & Jirawat Wedding Ceremony</title>
+    <meta
+      name="description"
+      content="Save the date for Areeya and Jirawat's wedding ceremony on 29 July 2026 at 10:00 AM."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=EB+Garamond:wght@400;500;600;700&family=Noto+Sans+Thai:wght@400;600;700;800&family=Nunito:wght@700;800&family=Pinyon+Script&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css?v=20260624-6" />
+  </head>
+  <body>
+    <aside class="wish-counter" aria-label="Granted wishes counter">
+      <span id="wish-count">0</span>
+      <small>Granted Wishes</small>
+    </aside>
+
+    <header class="hero" id="home">
+      <nav class="nav" aria-label="Primary">
+        <a class="brand" href="#home" aria-label="Areeya and Jirawat wedding home">
+          <img src="assets/logo.png" alt="" />
+          <span>Areeya & Jirawat</span>
+        </a>
+        <div class="nav-links">
+          <a href="#gallery">Gallery</a>
+          <a href="#wishes">Wishes</a>
+        </div>
+      </nav>
+
+      <section class="hero-copy" aria-labelledby="hero-title">
+        <p class="eyebrow">Wedding Ceremony</p>
+        <h1 id="hero-title">Areeya & Jirawat</h1>
+        <p class="hero-date">29 July 2026 | 10:00 AM</p>
+        <p class="hero-text">
+          A sunny morning celebration filled with warmth, laughter, and the people
+          who make this day feel like home.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#wishes">Leave a Wish</a>
+          <a class="button secondary" href="#gallery">View Gallery</a>
+        </div>
+
+        <div class="hero-countdown" role="timer" aria-live="polite" aria-label="Countdown to wedding ceremony">
+          <div class="time-box">
+            <span id="days">000</span>
+            <small>Days</small>
+          </div>
+          <div class="time-box">
+            <span id="hours">00</span>
+            <small>Hours</small>
+          </div>
+          <div class="time-box">
+            <span id="minutes">00</span>
+            <small>Minutes</small>
+          </div>
+          <div class="time-box">
+            <span id="seconds">00</span>
+            <small>Seconds</small>
+          </div>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section class="gallery-section" id="gallery" aria-labelledby="gallery-title">
+        <div class="section-inner">
+          <div class="section-heading">
+            <p class="eyebrow dark">Gallery</p>
+            <h2 id="gallery-title">Bright Little Moments</h2>
+            <p class="section-lede">
+              A soft, sunlit collection from the pre-wedding photoshoot.
+            </p>
+          </div>
+
+          <div class="gallery-grid" id="gallery-grid"></div>
+        </div>
+      </section>
+
+      <section class="wish-section" id="wishes" aria-labelledby="wish-title">
+        <div class="section-inner wish-layout">
+          <div class="wish-copy">
+            <p class="eyebrow dark">Leave a Wish</p>
+            <h2 id="wish-title">Send Love to the Couple</h2>
+            <p class="section-lede">
+              Write a short wish and your name. Your message will join the rolling
+              credit wall below.
+            </p>
+
+            <form class="wish-form" id="wish-form">
+              <label>
+                Your name
+                <input
+                  id="guest-name"
+                  name="guestName"
+                  type="text"
+                  maxlength="60"
+                  placeholder="Your name / ชื่อของคุณ"
+                  autocomplete="name"
+                  required
+                />
+              </label>
+              <label>
+                Your wish
+                <textarea
+                  id="guest-wish"
+                  name="guestWish"
+                  maxlength="220"
+                  placeholder="Wishing you a lifetime of sunshine and joy... / ขอให้มีความสุขมากๆ"
+                  required
+                ></textarea>
+              </label>
+              <button class="button primary form-button" type="submit">Post Wish</button>
+              <p class="form-note" id="form-note" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+
+          <div class="credits-panel" aria-label="Wedding wishes credit roll">
+            <div class="credits-frame">
+              <div class="credits-track" id="credits-track"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="lightbox" id="lightbox" hidden>
+      <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close image">
+        x
+      </button>
+      <img id="lightbox-image" alt="" />
+    </div>
+
+    <script src="script.js?v=20260624-13"></script>
+  </body>
+</html>
